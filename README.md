@@ -1,1 +1,1 @@
-# mitt-f-rsta-ai-projekt
+# mitt-forsta-ai-projekt
